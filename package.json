@@ -1,0 +1,23 @@
+{
+  "name": "random-door",
+  "type": "module",
+  "description": "",
+  "scripts": {
+     "start": "parcel src/index.html",
+     "build": "parcel build src/index.html --public-url ./"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sheremetkyryl/random-door.git"
+  },
+  "keywords": [],
+  "author": "Sheremet Kyryl <kruisher@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sheremetkyryl/random-door/issues"
+  },
+  "homepage": "https://github.com/sheremetkyryl/random-door#readme",
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  }
+}

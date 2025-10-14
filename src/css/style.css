@@ -1,0 +1,35 @@
+body {
+    background-color: rgb(56, 56, 56);
+}
+ul {
+    list-style: none;
+}
+.doors-title {
+    color: white;
+}
+.door-item {
+    margin-bottom: 10px;
+}
+.door-button {
+    background-color: grey;
+    color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 15px;
+    padding: 5px 20px;
+}
+.door-button:hover{
+    background-color: rgb(83, 83, 83);
+    transition: 250ms;
+}
+.reset {
+    margin-top: 10px;
+    font-size: 20px;
+    color: white;
+    border-radius: 10px;
+    padding: 10px 30px;
+}
+.reset:hover{
+    background-color: rgb(83, 83, 83);
+    transition: 250ms;
+}
